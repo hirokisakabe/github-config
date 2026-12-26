@@ -100,16 +100,6 @@ repositories:
       security:
         vulnerability_alerts: true
         automated_security_fixes: true
-  - name: career
-    spec:
-      actions:
-        enabled: true
-        workflow_permissions: write
-        can_approve_pull_requests: true
-      visibility: private
-      security:
-        vulnerability_alerts: true
-        automated_security_fixes: true
   - name: hirokisakabe-nihonshi
     spec:
       actions:
